@@ -3,7 +3,7 @@
 // here, so there's one place to keep them in sync.
 export const profile = {
   name: "Sam Clark",
-  role: "Full Stack Web Developer",
+  role: "Full Stack Developer",
   company: {
     name: "Level Agency",
     url: "https://www.level.agency/",

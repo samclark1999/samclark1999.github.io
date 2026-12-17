@@ -35,7 +35,8 @@ export const projects = [
   {
     id: 4,
     title: "Post Status Changer",
-    description: "A WordPress plugin with a GUI to change the post status for multiple posts at once.",
+    description:
+      "A WordPress plugin with a GUI to change the post status for multiple posts at once.",
     technologies: ["PHP", "WordPress", "JavaScript", "jQuery"],
     link: "https://github.com/samclark1999/wp-post-status-changer",
     isClient: false,
@@ -70,5 +71,25 @@ export const projects = [
     link: "https://childrensdentalhealth.com",
     isClient: true,
     category: "career",
+  },
+  {
+    id: 8,
+    title: "Berks Technical Institute",
+    description:
+      "This is a EDU site I built for this institution. Alot of focus was spent on AA compliance and making sure leads were flowing into their CRM.",
+    technologies: ["WordPress", "JavaScript", "PHP", "SASS"],
+    link: "https://www.berks.edu/",
+    isClient: true,
+    category: "career",
+  },
+  {
+    id: 9,
+    title: "Trading App",
+    description:
+      "Scans your trading watchlist on the timeframes you choose, runs toggleable strategies, marks support and resistance, and lists the day's signals so you can review them after work. This uses API connections to TradingView and Alpaca. *Paper trading and research only; not financial advice.",
+    technologies: ["Python", "JavaScript", "APIs", "SASS"],
+    link: "https://github.com/samclark1999/trading-app",
+    isClient: false,
+    category: "personal",
   },
 ];

@@ -8,11 +8,10 @@ export const profile = {
     name: "Level Agency",
     url: "https://www.level.agency/",
   },
-  tagline: "Crafting fast, accessible, high-performing websites for clients.",
+  tagline:
+    "I build custom solutions for clients, then teach their teams to get the most out of them",
   bio: [
-    "Most websites look great but never reach their full potential. The problem usually isn't design; it's that the site wasn't built with performance, SEO, or scalability in mind.",
-    "That's where I come in. I build websites and applications that look great and perform even better. At Level Agency, I've led full site redesigns and served as the primary developer on client retainers, shipping fast, accessible, and scalable builds across React, WordPress, and everything in between.",
-    "If you're looking for someone who thinks about the whole picture, not just how a site looks but how it performs and grows, let's connect!",
+    "Over five years at Level Agency, I've grown from web developer to the primary technical contact on 50+ client accounts, including 15+ full site redesigns. I build custom plugins, React-based Gutenberg blocks, and integrations like a 3D web app that pulls live inventory from a client's ERP and rental system through REST APIs.Not only have I built these solutions for clients, I train client teams so they can manage it on their own, and I write clear documentation so the code and workflows can be maintained long after launch, by the client or next developer. If you need someone who can build it, launch it, train your team on it, and keep it running, let's connect!",
   ],
   stats: [
     { value: 1000, suffix: "+", decimals: 0, label: "Tasks Completed" },
